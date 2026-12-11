@@ -12,6 +12,10 @@ This guide should be applied to **every page, component, modal, form,
 table, dashboard, authentication screen, customer page, staff page,
 receptionist page, and admin page**.
 
+## Design Quality Rule
+
+Responsive fixes must preserve the existing TouchNRelief design and solve an observed usability problem. Do not introduce generic card grids, oversized headings, decorative gradients, excessive pills, duplicated mobile components, arbitrary breakpoints, or hidden overflow simply to make a screen appear redesigned. Apply [`docs/ai/14_ANTI_AI_SLOP_STANDARD.md`](docs/ai/14_ANTI_AI_SLOP_STANDARD.md) during every responsive audit.
+
 ------------------------------------------------------------------------
 
 ## 1. Core Responsive Requirements

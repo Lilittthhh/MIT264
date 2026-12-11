@@ -93,7 +93,36 @@ The interface should look intentionally designed for THIS application's actual p
 
 ---
 
+# 4A. Avoid AI Slop in Every Deliverable
+
+AI slop includes any output that is generic, decorative, invented, repetitive, vague, or disconnected from the inspected project. This rule applies to code, UI, copy, features, tests, documentation, analysis, and recommendations.
+
+Before accepting an output, verify that it:
+
+- Names the real TouchNRelief user, workflow, state, and source of truth involved.
+- Reuses an existing component, service, pattern, or term where one already exists.
+- Solves an observed problem instead of adding fashionable patterns or speculative features.
+- Uses real project data and terminology instead of placeholder metrics, fake testimonials, generic wellness claims, or invented capabilities.
+- Keeps each label, paragraph, visual element, abstraction, and test only when it has a clear purpose.
+- Avoids canned introductions, repeated summaries, inflated claims, vague benefits, and generic advice that could be pasted into an unrelated project.
+- States evidence and verification precisely, including what was not verified.
+
+Reject or revise the result when:
+
+- The same answer would fit an unrelated salon, ecommerce site, or SaaS dashboard with only the name changed.
+- The design depends on excessive cards, pills, gradients, shadows, icons, empty space, or animation without helping the workflow.
+- The code adds wrappers, helpers, dependencies, layers, or configuration without a concrete current need.
+- The test only mirrors implementation details or asserts decorative styling without protecting user behavior.
+- The copy sounds promotional or polished but does not help the user decide or act.
+- The recommendation invents data, business rules, integrations, security claims, or requirements that were not found in the repository or supplied by the user.
+
+When uncertain, inspect more project evidence and make a smaller, more specific change.
+
+---
+
 # 5. Study the Existing Design First
+
+For UI work, read the root [DESIGN.md](DESIGN.md) and its linked project standards before editing. It records the TouchNRelief visual direction and the critique, audit, and rendered-browser review sequence.
 
 Before designing or redesigning any page, inspect the existing:
 

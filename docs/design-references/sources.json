@@ -1,0 +1,29 @@
+[
+    {
+        "file":  "impeccable-skill.md",
+        "repository":  "pbakaus/impeccable",
+        "path":  ".agents/skills/impeccable/SKILL.md",
+        "commit":  "9fadc41729c38fd47d7ae622b501558653f9d2e9",
+        "url":  "https://raw.githubusercontent.com/pbakaus/impeccable/9fadc41729c38fd47d7ae622b501558653f9d2e9/.agents/skills/impeccable/SKILL.md",
+        "license":  "impeccable-skill.LICENSE.txt",
+        "sha256":  "FAB04B31F946573B00A8559DB1FC070F8EA5825254D491C2B13156E5661A86D7"
+    },
+    {
+        "file":  "taste-skill.md",
+        "repository":  "Leonxlnx/taste-skill",
+        "path":  "skills/taste-skill/SKILL.md",
+        "commit":  "12af471f627f866411b4bd785b19646d3672784c",
+        "url":  "https://raw.githubusercontent.com/Leonxlnx/taste-skill/12af471f627f866411b4bd785b19646d3672784c/skills/taste-skill/SKILL.md",
+        "license":  "taste-skill.LICENSE.txt",
+        "sha256":  "3435ED963B15A1B6447746EC8844AB2CD38D8D2E8EAD3451937F42DF01E408C4"
+    },
+    {
+        "file":  "web-interface-guidelines.md",
+        "repository":  "vercel-labs/web-interface-guidelines",
+        "path":  "command.md",
+        "commit":  "434b7f91364665f2f733b310ec54809bf8f37937",
+        "url":  "https://raw.githubusercontent.com/vercel-labs/web-interface-guidelines/434b7f91364665f2f733b310ec54809bf8f37937/command.md",
+        "license":  "web-interface-guidelines.LICENSE.txt",
+        "sha256":  "D246B026F4F29B5823A9CC857F9EDF3D2507002E055E32040CADEAF3B38E0234"
+    }
+]
